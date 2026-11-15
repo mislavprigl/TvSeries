@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TvSeries.ConsoleApp/TvSeries.ConsoleApp.csproj" />
+  <Project Path="TvSeries.Library/TvSeries.Library.csproj" />
+</Solution>
